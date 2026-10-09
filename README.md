@@ -15,7 +15,7 @@ I build intelligent, real-world solutions at the intersection of AI, Data Scienc
 ### 🎯 About Me
 
 - 🎓 B.Tech Artificial Intelligence & Data Science, V.S.B College of Engineering Technical Campus
-- 💡 Focused on AI, Machine Learning, Generative AI, and Data Analytics
+- 💡 Focused on AI, Machine Learning,Data Engineer, Generative AI, and Data Analytics
 - 🧠 Building projects that combine NLP, cloud infrastructure, and clean UI/UX
 - 🌱 Currently deepening my knowledge of LLM applications, PySpark, and AI Agents
 - 🎯 Goal: become an AI Engineer who ships products that solve real problems — not just prototypes
