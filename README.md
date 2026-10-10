@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Hari Prasath R</h1>
+<h1 align="center">Hey! 👋, I'm Hari Prasath R</h1>
 <h3 align="center">AI & Data Science Student | AI Developer | Cloud Enthusiast</h3>
 
 <p align="center">
