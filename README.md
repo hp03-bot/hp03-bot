@@ -1,5 +1,5 @@
 <h1 align="center">Hey! 👋, I'm Hari Prasath R</h1>
-<h3 align="center">AI & Data Science Student | AI Developer | Cloud Enthusiast</h3>
+<h3 colour ="Blue">AI & Data Science Student | AI Developer | Cloud Engineer</h3>
 
 <p align="center">
 I build intelligent, real-world solutions at the intersection of AI, Data Science, and Cloud — currently on the path to becoming an AI Engineer
